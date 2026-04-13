@@ -6,6 +6,8 @@ import Hero from './components/hero/hero'
 import Intro from './components/intro/intro'
 import Gallery from './components/gallery/gallery'
 import ScrollDriven from './components/scrolldriven/scrolldriven'
+import HoverGallery from './components/hovergallery/hovergallery'
+import Carousel from './components/carousel/carousel'
 
 function App() {
   const sectionBref = useRef(null)
@@ -18,9 +20,8 @@ function App() {
       <Intro sectionBref={sectionBref} />
       <Gallery />
       <ScrollDriven />
-      <section style={{ height: "100vh", position: "relative", background: "white"}}>
-
-      </section>
+      <HoverGallery />
+      <Carousel />
     </>
   )
 }

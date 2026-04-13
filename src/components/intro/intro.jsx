@@ -1,6 +1,7 @@
 import { motion, useScroll, useTransform } from 'motion/react';
 import './intro.scss';
 import { useRef } from 'react';
+import AnimatedText from '../animatedtext/animatedtext';
 
 export default function Intro({ sectionBref }) {
 
@@ -9,14 +10,18 @@ export default function Intro({ sectionBref }) {
         target: galleryRef,
         offset: ["start end", "end start"]
     });
-
     const y = useTransform(scrollYProgress, [0, 1], ["0", "-200px"]);
 
     return(
         <section className='intro' ref={sectionBref}>
             <div className='intro__wrapper'>
                 <div className='intro__content'>
-                    <p className='intro__content-text'><span className='intro__content-text--opacity'>Lorem ipsum dolor sit amet.</span> Consectetur adipisicing elit. Error illum unde officia tempora. Officiis laborum expedita harum illum earum ad maiores, iste blanditiis architecto, reprehenderit pariatur? Consectetur eligendi nesciunt quam?</p>
+                    <p className='intro__content-text'>
+                        <span className='intro__content-text--opacity'>Lorem ipsum dolor sit amet.</span> 
+                        <AnimatedText 
+                            text={"Consectetur adipisicing elit. Error illum unde officia tempora. Officiis laborum expedita harum illum earum ad maiores, iste blanditiis architecto, reprehenderit pariatur? Consectetur eligendi nesciunt quam?"}
+                        />
+                    </p>
                 </div>
                 <div className='intro__gallery' ref={galleryRef}>
                     <div className='intro__item'>
