@@ -1,0 +1,68 @@
+.gallery{
+    color: white;
+    background: #151515 ;
+    position: relative;
+    height: 500vh;
+    padding-bottom: 5rem;
+
+    &__sticky{
+        overflow-x: hidden;
+        position: sticky;
+        top: 0;
+
+        h2{
+            padding: 8rem 0;
+            text-align: center;
+        }
+    }
+
+    &__wrapper{
+        display: flex;
+        flex-wrap: nowrap;
+        padding: 0 1rem;
+        gap: 1rem;
+    }
+}
+
+.card{
+    width: 550px;
+    flex: 0 0 auto;
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+
+    &__index{
+        font-size: 1.5rem;
+    }
+
+    &__separation{
+        display: flex;
+        align-items: center;
+        gap: 0.5rem;
+
+        &-dot{
+            width: 5px;
+            height: 5px;
+            background: rgba(255, 255, 255, 0.5);
+            border-radius: 9999px;
+        }
+
+        &-line{
+            width: 100%;
+            height: 1px;
+            background: rgba(255, 255, 255, 0.5);
+        }
+    }
+
+    &__image-wrapper{
+        height: 350px;
+        width: 100%;
+        overflow: hidden;
+    }
+
+    &__image{
+        object-fit: cover;
+        object-position: center;
+        width: 120%;
+    }
+}
